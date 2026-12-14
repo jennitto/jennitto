@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.png" width="100%" />
+<img src="assets/John-Jennitto-GitHub-Banner.png" width="100%" />
 
 <br/>
 
