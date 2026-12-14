@@ -185,18 +185,6 @@ Developing RESTful APIs using Django REST Framework.
 
 ---
 
-<!-- CONTRIBUTION SNAKE -->
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/jennitto/jennitto/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-
-</div>
-
----
-
 <!-- DEVELOPER GOALS -->
 
 <h2 align="center">🎯 DEVELOPER GOALS</h2>
