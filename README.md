@@ -4,28 +4,31 @@
 <!-- HERO BANNER -->
 <img src="assets/John-Jennitto-GitHub-Banner.png" width="100%" />
 
-<br/>
+<br/><br/>
 
 <!-- ANIMATED INTRO -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+John+Jennitto+%F0%9F%91%8B;Python+Full+Stack+Trainer;Full+Stack+Developer;Building+Real+World+Applications" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+John+Jennitto+%F0%9F%91%8B;Python+Full+Stack+Trainer;Full+Stack+Developer;Building+Real+World+Applications" />
 
 <h3>🐍 Python Full Stack Trainer | Full Stack Developer</h3>
 
-<p>
-  <b>Build • Learn • Grow 🚀</b>
-</p>
+<p><b>Build • Learn • Grow 🚀</b></p>
 
-<!-- PROFILE COUNTER -->
+<!-- PROFILE VIEWS -->
 <img src="https://komarev.com/ghpvc/?username=jennitto&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 
 <br/><br/>
 
 <!-- SOCIAL LINKS -->
 <a href="https://github.com/jennitto">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/johnjennitto07">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://portfolio-jennitto.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
@@ -50,7 +53,7 @@
 
 ---
 
-<!-- TECH STACK -->
+<!-- TECHNOLOGY STACK -->
 
 <h2 align="center">⚡ TECHNOLOGY STACK</h2>
 
@@ -63,14 +66,14 @@
 <h3 align="center">🎨 Frontend Development</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+<img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
 <h3 align="center">⚙️ Backend Development</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,django" />
-<img src="https://img.shields.io/badge/DRF-Django%20REST%20Framework-red?style=for-the-badge&logo=django" />
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-red?style=for-the-badge&logo=django&logoColor=white" />
 </p>
 
 <h3 align="center">🗄️ Database</h3>
@@ -93,7 +96,7 @@
 
 <div align="center">
 
-| Technology | Focus |
+| Technology | Learning Focus |
 |:---:|:---|
 | 🤖 AI Tools | AI-Assisted Development |
 | ⚛️ React | Advanced Frontend Development |
@@ -111,59 +114,81 @@
 
 <table align="center">
 <tr>
-<td width="50%">
+
+<td width="50%" valign="top">
 
 <h3 align="center">🎓 Student Management System</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Django-Python-green?style=flat-square" />
-<img src="https://img.shields.io/badge/Database-PostgreSQL-blue?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-Django-green?style=flat-square"/>
+<img src="https://img.shields.io/badge/PostgreSQL-blue?style=flat-square"/>
 </p>
 
-Student information management with CRUD operations and database integration.
+Student information management system with CRUD operations and database integration.
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3 align="center">📝 Django CRUD Application</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Python-Django-green?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-Django-green?style=flat-square"/>
 </p>
 
 Create, Read, Update and Delete functionality using Django views and templates.
 
 </td>
+
 </tr>
 
 <tr>
-<td width="50%">
+
+<td width="50%" valign="top">
 
 <h3 align="center">🌐 Full Stack Web Application</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/React-Frontend-blue?style=flat-square" />
-<img src="https://img.shields.io/badge/Django-Backend-green?style=flat-square" />
+<img src="https://img.shields.io/badge/React-Frontend-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/Django-Backend-green?style=flat-square"/>
 </p>
 
 Frontend and backend integration with database connectivity.
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
 <h3 align="center">🔗 REST API Development</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/DRF-REST%20API-red?style=flat-square" />
+<img src="https://img.shields.io/badge/DRF-REST%20API-red?style=flat-square"/>
 </p>
 
-Developing RESTful APIs using Django REST Framework.
+Building RESTful APIs using Django REST Framework.
 
 </td>
+
 </tr>
 </table>
+
+---
+
+<!-- PORTFOLIO -->
+
+<h2 align="center">🌐 MY PORTFOLIO</h2>
+
+<div align="center">
+
+<a href="https://portfolio-jennitto.vercel.app">
+<img src="https://img.shields.io/badge/🚀_Explore_My_Portfolio-Visit_Now-0078D4?style=for-the-badge" />
+</a>
+
+<br/><br/>
+
+**Explore my portfolio to discover my developer profile, skills and projects.**
+
+</div>
 
 ---
 
@@ -179,7 +204,19 @@ Developing RESTful APIs using Django REST Framework.
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=jennitto&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=jennitto&theme=tokyonight&hide_border=true&border_radius=10" />
+
+</div>
+
+---
+
+<!-- CONTRIBUTION SNAKE -->
+
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/jennitto/jennitto/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
 
 </div>
 
@@ -191,13 +228,21 @@ Developing RESTful APIs using Django REST Framework.
 
 <div align="center">
 
-🚀 Build scalable Full Stack Applications
+🚀 Build Scalable Full Stack Applications
 
-💡 Explore AI-powered development
+<br/>
+
+🤖 Explore AI-Powered Development
+
+<br/>
 
 🌐 Improve Backend & API Architecture
 
-🎓 Help aspiring developers grow
+<br/>
+
+🎓 Help Aspiring Developers Grow
+
+<br/>
 
 🔥 Contribute to Open Source Projects
 
@@ -205,28 +250,36 @@ Developing RESTful APIs using Django REST Framework.
 
 ---
 
-<!-- CONNECT -->
+<!-- CONNECT WITH ME -->
 
 <h2 align="center">🤝 LET'S CONNECT</h2>
 
 <div align="center">
 
 <a href="https://github.com/jennitto">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/johnjennitto07">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://portfolio-jennitto.vercel.app" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
 
 <br/>
 
+<!-- FOOTER ANIMATION -->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+profile!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Build+%E2%80%A2+Learn+%E2%80%A2+Grow" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Thanks+for+visiting+my+profile!;Keep+Learning+%F0%9F%9A%80;Keep+Building+%F0%9F%92%BB;Build+%E2%80%A2+Learn+%E2%80%A2+Grow" />
 
 <h3>💙 Thanks for visiting my GitHub profile!</h3>
+
+<b>Build • Learn • Grow 🚀</b>
 
 </div>
